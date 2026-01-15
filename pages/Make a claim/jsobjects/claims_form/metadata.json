@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "67f9e7b116368e71bb628af5_6fd66701-b11c-4750-869e-338cc92aa338",
+  "id": "Make a claim_claims_form",
+  "unpublishedCollection": {
+    "name": "claims_form",
+    "pageId": "Make a claim",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

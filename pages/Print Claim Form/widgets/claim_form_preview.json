@@ -1,0 +1,51 @@
+{
+  "animateLoading": true,
+  "bottomRow": 62,
+  "displayName": "Document Viewer",
+  "docUrl": "{{JSObject1.build_pdf()}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "docUrl"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "hideCard": false,
+  "iconSVG": "https://appcdn.appsmith.com/static/media/icon.c7d572f66b477de57fcec8776c95154f.svg",
+  "isCanvas": false,
+  "isDeprecated": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "7jltgd426h",
+  "leftColumn": 40,
+  "mobileBottomRow": 40,
+  "mobileLeftColumn": 40,
+  "mobileRightColumn": 64,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "onCanvasUI": {
+    "disableParentSelection": false,
+    "focusBGCSSVar": "--on-canvas-ui-widget-focus",
+    "focusColorCSSVar": "--on-canvas-ui-widget-selection",
+    "selectionBGCSSVar": "--on-canvas-ui-widget-selection",
+    "selectionColorCSSVar": "--on-canvas-ui-widget-focus"
+  },
+  "parentColumnSpace": 19.234375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "searchTags": [
+    "pdf"
+  ],
+  "tags": [
+    "Media"
+  ],
+  "thumbnailSVG": "https://appcdn.appsmith.com/static/media/thumbnail.90b68df6fa9cdb12189336cd5c4ed121.svg",
+  "topRow": 0,
+  "type": "DOCUMENT_VIEWER_WIDGET",
+  "version": 1,
+  "widgetId": "kgfurrfjjo",
+  "widgetName": "claim_form_preview"
+}
